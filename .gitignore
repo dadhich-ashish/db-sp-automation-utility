@@ -1,0 +1,38 @@
+# Database Configuration (contains credentials)
+.sp-config
+.sp-config.*
+
+# OS Files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editor Files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.project
+.classpath
+.settings/
+
+# Logs
+*.log
+logs/
+*.sqllog
+
+# Backup Files
+*.bak
+*.backup
+*.old
+
+# Temporary Files
+*.tmp
+temp/
+tmp/
+
+# Environment-specific configs
+.env
+.env.local
+.env.*.local
